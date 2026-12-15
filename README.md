@@ -26,6 +26,6 @@ This project is part of my learning journey in Python and GUI development.
 ### ▶️ Run the App
 Clone the repo and run the script:
 ```bash
-git clone https://github.com/YOUR-USERNAME/calculator-app.git
+git clone https://github.com/rochb005/calculator-app.git
 cd calculator-app
 python calculator.py
